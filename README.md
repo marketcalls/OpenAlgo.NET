@@ -1960,6 +1960,12 @@ var response = await strategy.StrategyOrderAsync(symbol: "NIFTY", action: "BUY",
 call fails or returns a non-success status code (mirroring the Python SDK's
 `requests.exceptions.RequestException`).
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ---
 
 ## License
